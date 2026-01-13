@@ -1,1 +1,0 @@
-Checking the working of github pages.
